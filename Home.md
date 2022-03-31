@@ -3,3 +3,4 @@ Please keep in mind, that all predictions are made from data on intended online 
 
 How reliable are the data on planned availability? [Read all about it](https://forums.vatsim.net/topic/32942-is-it-common-procedure-for-a-controller-to-book-their-availability/)
 
+## Source
