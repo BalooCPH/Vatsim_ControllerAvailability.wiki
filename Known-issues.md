@@ -1,1 +1,1 @@
-Go to [Issue list](https://github.com/BalooCPH/Vatsim_ControllerAvailability/issues)to view any open issues and the progress in resolving them.
+Go to [Issue list](https://github.com/BalooCPH/Vatsim_ControllerAvailability/issues) to view any open issues and the progress in resolving them.
